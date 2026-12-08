@@ -14,7 +14,9 @@ spec fields:
 import json, sys, html, re
 from playwright.sync_api import sync_playwright
 
+LIME = "#C6F21E"  # Blockmaxx brand lime (adjust to exact brand hex)
 THEMES = {
+    "lime": LIME,
     "cyan": "#3DD6F5",
     "amber": "#F5B83D",
     "red": "#FF4D4D",
@@ -26,7 +28,7 @@ def accentize(text, color):
     return t.replace("\n", "<br>")
 
 def build(spec):
-    c = THEMES.get(spec.get("theme", "cyan"), THEMES["cyan"])
+    c = THEMES.get(spec.get("theme", "lime"), THEMES["lime"])
     bullets = "".join(
         f'<li><span class="dot" style="background:{c}"></span>{html.escape(b)}</li>'
         for b in spec.get("bullets", [])[:4]

@@ -1,12 +1,13 @@
 # Blockmaxx daily Instagram playbook
 
 Brand: Blockmaxx — automotive & architectural security film and PPF (paint protection film). Site: blkmaxx.com. Instagram: @blockmaxx.
+Brand colors: black background + Blockmaxx lime (#C6F21E). Always use theme "lime".
 Language: **English** (captions and art).
 Schedule: one feed post per day at **13:09 America/Sao_Paulo**, published automatically via Metricool (brand/blogId 7989245).
 
 ## Daily steps
 1. Read `log.md` to see recent topics; pick the next topic from the rotation below, not used in the last 14 days.
-2. Write `posts/YYYY-MM-DD.json` (fields: kicker, headline with `\n` and `*accent*`, body, bullets ≤3, cta, theme cyan|amber|red).
+2. Write `posts/YYYY-MM-DD.json` (fields: kicker, headline with `\n` and `*accent*`, body, bullets ≤3, cta, theme lime (brand default)|cyan|amber|red).
    Headline ≤ 3 short lines, ~22 characters per line max.
 3. Render: `python3 tools/render.py posts/YYYY-MM-DD.json posts/YYYY-MM-DD.png`, then look at the PNG to check nothing overflows.
 4. Commit and push to `main`. Image URL:

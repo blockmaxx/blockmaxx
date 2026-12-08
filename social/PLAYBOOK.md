@@ -1,13 +1,14 @@
 # Blockmaxx daily Instagram playbook
 
 Brand: Blockmaxx — automotive & architectural security film and PPF (paint protection film). Site: blkmaxx.com. Instagram: @blockmaxx.
-Brand colors: black background + Blockmaxx lime (#C6F21E). Always use theme "lime".
+Brand style is built into tools/render.py: charcoal #101417, Blockmaxx green #8AD230, real logo from assets/, green footer bar (matches the PPF roll seal). Do not change colors or logo.
+Give PPF and security film equal weight across the week (alternate them).
 Language: **English** (captions and art).
 Schedule: one feed post per day at **13:09 America/Sao_Paulo**, published automatically via Metricool (brand/blogId 7989245).
 
 ## Daily steps
 1. Read `log.md` to see recent topics; pick the next topic from the rotation below, not used in the last 14 days.
-2. Write `posts/YYYY-MM-DD.json` (fields: kicker, headline with `\n` and `*accent*`, body, bullets ≤3, cta, theme lime (brand default)|cyan|amber|red).
+2. Write `posts/YYYY-MM-DD.json` (fields: kicker, headline with `\n` and `*accent*`, body, bullets ≤3, cta).
    Headline ≤ 3 short lines, ~22 characters per line max.
 3. Render: `python3 tools/render.py posts/YYYY-MM-DD.json posts/YYYY-MM-DD.png`, then look at the PNG to check nothing overflows.
 4. Commit and push to `main`. Image URL:
@@ -23,7 +24,7 @@ Schedule: one feed post per day at **13:09 America/Sao_Paulo**, published automa
 - Gloss vs matte (satin) PPF
 - Full front vs full body coverage
 - PPF vs ceramic coating (and combining both)
-- Security film for car windows (anti-smash, anti-theft)
+- Security film for car windows ("Israeli protection system", anti smash-and-grab, 5-year warranty)
 - Security film for homes and storefronts (break-in delay)
 - Heat rejection & UV protection (99% UV, interior protection)
 - Privacy / tint levels explained
@@ -32,8 +33,8 @@ Schedule: one feed post per day at **13:09 America/Sao_Paulo**, published automa
 - Resale value protection
 - Behind the install (process steps)
 - New car? Protect it before the first drive
-- Warranty & film quality
+- Warranty & film quality (PPF: 10-year warranty, 8.5 mil, Covestro substrate; lines Gloss, Matte, Jet Black)
 - Seasonal: summer heat, holidays, road trips
 - FAQ: how long does install take
 
-Never invent prices, promotions, warranty years or customer reviews — keep claims general unless the owner provides specifics.
+Never invent prices, promotions, other warranty terms or customer reviews — keep claims general unless the owner provides specifics.

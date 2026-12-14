@@ -1,4 +1,5 @@
 # Post log
+2026-12-14 | Gloss vs matte (satin) PPF | Shine or satin? Both protect. | reel
 2026-12-13 | Privacy / tint levels explained | See out. Not in. | image
 2026-12-12 | Rock chips on highways | Rock chips happen. Damage doesn't. | reel
 2026-12-11 | Heat rejection & UV protection | Block the sun. Keep the view. | image

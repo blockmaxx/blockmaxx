@@ -1,4 +1,5 @@
 # Post log
+2026-12-17 | Myth vs fact (security film) | Unbreakable? No. Tougher? Yes. | image
 2026-12-16 | Full front vs full body coverage | Full front? Or full body? | reel
 2026-12-15 | Seasonal: holidays (car security film) | Gifts inside? Guard the glass. | image
 2026-12-14 | Gloss vs matte (satin) PPF | Shine or satin? Both protect. | reel

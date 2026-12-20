@@ -1,4 +1,5 @@
 # Post log
+2026-12-20 | Resale value protection | Sell it later. Like new. | reel
 2026-12-19 | Aftercare tips | Fresh film? Treat it right. | image
 2026-12-18 | PPF vs ceramic coating | PPF or ceramic? Why not both. | reel
 2026-12-17 | Myth vs fact (security film) | Unbreakable? No. Tougher? Yes. | image

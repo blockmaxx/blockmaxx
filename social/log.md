@@ -1,4 +1,5 @@
 # Post log
+2026-12-23 | Security film for car windows (smash-and-grab) | Quick grab? Not today. | image
 2026-12-22 | New car? Protect it before the first drive | New car? Wrap it first. | reel
 2026-12-21 | Behind the install (security film) | Clean. Cut. Lock it in. | image
 2026-12-20 | Resale value protection | Sell it later. Like new. | reel

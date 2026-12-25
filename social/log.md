@@ -1,4 +1,5 @@
 # Post log
+2026-12-25 | Security film for homes and storefronts | Doors locked. Glass too? | image
 2026-12-24 | Warranty & film quality (PPF) | Thick film. Long warranty. | reel
 2026-12-23 | Security film for car windows (smash-and-grab) | Quick grab? Not today. | image
 2026-12-22 | New car? Protect it before the first drive | New car? Wrap it first. | reel

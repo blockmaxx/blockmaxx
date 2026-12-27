@@ -1,4 +1,5 @@
 # Post log
+2026-12-27 | Heat rejection & UV protection | Strong sun? Cooler inside. | image
 2026-12-26 | What PPF is and how it works | Clear film. Real armor. | reel
 2026-12-25 | Security film for homes and storefronts | Doors locked. Glass too? | image
 2026-12-24 | Warranty & film quality (PPF) | Thick film. Long warranty. | reel

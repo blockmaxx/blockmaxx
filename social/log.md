@@ -1,4 +1,5 @@
 # Post log
+2026-12-29 | Privacy / tint levels explained | Dark or light? Find your shade. | image
 2026-12-28 | Self-healing PPF | Light scratch? Heat fixes it. | reel
 2026-12-27 | Heat rejection & UV protection | Strong sun? Cooler inside. | image
 2026-12-26 | What PPF is and how it works | Clear film. Real armor. | reel

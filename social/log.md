@@ -1,4 +1,5 @@
 # Post log
+2027-01-02 | Myth vs fact (security film) | Blocks the view? Not at all. | image
 2027-01-01 | Gloss vs matte (satin) PPF | New year. New finish. | reel
 2026-12-31 | Seasonal: holidays (home security film) | Away for New Year? Glass on guard. | image
 2026-12-30 | Rock chips on highways | Road trip ahead? Bring your armor. | reel
